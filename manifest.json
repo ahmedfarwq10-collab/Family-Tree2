@@ -1,0 +1,27 @@
+{
+  "name": "شجرة عائلة أولاد إبراهيم",
+  "short_name": "أولاد إبراهيم",
+  "description": "موقع تفاعلي لتصفح شجرة عائلة أولاد إبراهيم والبحث بالاسم وحساب صلة القرابة.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#091830",
+  "theme_color": "#091830",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
